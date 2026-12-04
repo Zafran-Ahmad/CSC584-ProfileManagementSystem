@@ -15,10 +15,10 @@ A Java EE Web Application built using the Model-View-Controller (MVC) architectu
 
 ## System Screenshots
 ### 1. Registration Form (`index.html`)
-![Registration Form](screenshots/form.png)
+![Registration Form](screenshots/form.png.png)
 
 ### 2. Profile Confirmation (`profile.jsp`)
-![Profile Confirmation](screenshots/profile.png)
+![Profile Confirmation](screenshots/profile.png.png)
 
 ### 3. View & Search All Profiles (`viewProfiles.jsp`)
-![View All Profiles](screenshots/view_profiles.png)
+![View All Profiles](screenshots/view_profiles.png.png)
